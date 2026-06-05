@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shreshth 👋
 
-<!--
-**shreshthsinghal/shreshthsinghal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Dual Degree Student at BITS Pilani Goa
 
-Here are some ideas to get you started:
+🔬 Research Interests
+- Printed Electronics
+- Conductive Inks
+- Machine Learning for Materials Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Interests
+- Python
+- Data Science
+- FastAPI
+- Electronics
+- Signal Processing
+
+🚀 Current Projects
+- ElectroSim
+- Conductive Ink Optimization
+- Inventory Management System
+
+📫 Connect With Me
+
+LinkedIn: www.linkedin.com/in/shreshthsinghal
